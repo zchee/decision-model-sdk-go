@@ -57,7 +57,7 @@ jobs:
           check-latest: true
 
       # The root's rules (.golangci.yaml), so the repository has one rule set.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: latest
           working-directory: adapter
